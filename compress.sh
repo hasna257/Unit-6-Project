@@ -44,7 +44,7 @@ elif [[ "$COMPRESSION" == ZIP ]]; then
 elif [[ "$COMPRESSION" == TAR ]]; then
     # Creates a new tar archive ($ARCHIVE) and put $FILE inside it 
     echo "Compressing $FILE into $ARCHIVE using TAR..."
-    tar -cf $ARCHIVE $FILE
+    tar -czf $ARCHIVE $FILE
 else
     echo "ERROR: invalid compression format: $COMPRESSION"
     exit 1

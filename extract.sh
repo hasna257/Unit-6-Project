@@ -49,6 +49,6 @@ else
     exit 1
 fi
 
-# Compute the MD5 hash of the extracted file and compare it to the saved hash
+# Calculates the MD5 hash of the extracted file and compare it to the saved hash
 echo "Verifying MD5 hash for $FILE..."
 md5sum -c $HASH
